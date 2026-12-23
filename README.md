@@ -1,6 +1,6 @@
 ## Control de Gestión · Business Intelligence · Forecasting
 
-Profesional con **12 años en control de gestión, análisis financiero y BI**, principalmente en retail. Conecto el mundo de negocio con el de datos: diseño sistemas de control, modelos de forecasting y dashboards que se usan para decidir, no solo para reportar.
+Profesional con **12 años en control de gestión, análisis financiero y BI**. Conecto el mundo de negocio con el de datos: diseño sistemas de control, modelos de forecasting y dashboards que se usan para decidir, no solo para reportar.
 
 **En qué aporto**
 - Control de gestión y presupuesto: real vs presupuesto, rolling forecast, KPIs y análisis de EEFF
