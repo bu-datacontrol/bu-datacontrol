@@ -18,9 +18,9 @@ Profesional con **12 años en control de gestión, análisis financiero y BI**, 
 > Datos sintéticos en todos los proyectos: ilustran el método sin exponer información de empresas reales.
 
 ### Stack
-**BI y datos:** Power BI (DAX, Power Query) · SQL Server · SSIS · Azure Data Factory · BigQuery
-**Análisis:** Python (pandas, statsmodels, Prophet, scikit-learn, PM4Py) · Excel avanzado · Crystal Ball
-**Gestión:** Control de gestión · Presupuesto y forecast · BPM · Scrum
+- **BI y datos:** Power BI (DAX, Power Query) · SQL Server · SSIS · Azure Data Factory · BigQuery
+- **Análisis:** Python (pandas, statsmodels, Prophet, scikit-learn, PM4Py) · Excel avanzado · Crystal Ball
+- **Gestión:** Control de gestión · Presupuesto y forecast · BPM · Scrum
 
 ### Formación
-MBA · Diplomados en Control de Gestión, Ciencia de Datos y Business Intelligence · Ingeniería Civil Industrial 
+MBA · Diplomados en Control de Gestión, Ciencia de Datos y Business Intelligence · Ingeniería Civil Industrial (c)
