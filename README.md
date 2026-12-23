@@ -12,6 +12,8 @@ Profesional con **12 años en control de gestión, análisis financiero y BI**. 
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
+| [Rolling Forecast 12M: modelo financiero de 3 estados](https://github.com/bu-datacontrol/rolling-forecast-12m) · [demo en vivo](https://bu-datacontrol.github.io/rolling-forecast-12m/) | EERR, Balance y Flujo integrados con escenarios, sensibilidad de palancas y validación de cuadratura | JavaScript · Python · HTML |
+| [Informe de Directorio: cierre mensual automatizado](https://github.com/bu-datacontrol/informe-financiero-directorio) · [demo en vivo](https://bu-datacontrol.github.io/informe-financiero-directorio/) | Valida EEFF Real vs Presupuesto y genera dashboard + PDF de gerencia, con controles de cuadratura | Python · pandas · ReportLab |
 | [Forecast con Prophet: de la serie diaria a la decisión mensual](https://github.com/bu-datacontrol/forecast-prophet-ventas) | Proyección trimestral con backtesting, escenarios P10/P50/P90 y probabilidad de cumplir la meta | Python · Prophet |
 | [Forecast con SARIMAX y palancas de negocio](https://github.com/bu-datacontrol/forecast-sarimax-palancas) | Efecto de marketing, promoción y precio en la venta; escenarios, sensibilidad y riesgo de meta | Python · statsmodels |
 
