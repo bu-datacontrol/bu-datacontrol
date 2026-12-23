@@ -17,6 +17,7 @@ Profesional con **12 años en control de gestión, análisis financiero y BI**. 
 | [Forecast con Prophet: de la serie diaria a la decisión mensual](https://github.com/bu-datacontrol/forecast-prophet-ventas) | Proyección trimestral con backtesting, escenarios P10/P50/P90 y probabilidad de cumplir la meta | Python · Prophet |
 | [Forecast con SARIMAX y palancas de negocio](https://github.com/bu-datacontrol/forecast-sarimax-palancas) | Efecto de marketing, promoción y precio en la venta; escenarios, sensibilidad y riesgo de meta | Python · statsmodels |
 | [Process Mining del proceso de compras](https://github.com/bu-datacontrol/process-mining-compras) | Conformidad, cuellos de botella y reprocesos con PM4Py; matriz de decisión cuantificada (lead time de 10 a 7,6 días) y salida para Power BI | Python · PM4Py · SciPy |
+| [Pipeline ELT en GCP: SQL Server → BigQuery → Dataform](https://github.com/bu-datacontrol/elt-gcp-northwind) · [demo en vivo](https://bu-datacontrol.github.io/elt-gcp-northwind/) | Carga incremental por hash con MERGE, data warehouse en estrella con pruebas de calidad y dashboard comercial | Python · BigQuery · Dataform |
 
 > Datos sintéticos en todos los proyectos: ilustran el método sin exponer información de empresas reales.
 
