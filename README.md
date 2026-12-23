@@ -1,4 +1,4 @@
-## Control de Gestión · Business Intelligence · Forecasting
+## Control de Gestión · Business Intelligence · Data Science
 
 Profesional con **12 años en control de gestión, análisis financiero y BI**. Conecto el mundo de negocio con el de datos: diseño sistemas de control, modelos de forecasting y dashboards que se usan para decidir, no solo para reportar.
 
