@@ -19,6 +19,7 @@ Profesional con **12 años en control de gestión, análisis financiero y BI**. 
 | [Process Mining del proceso de compras](https://github.com/bu-datacontrol/process-mining-compras) · [demo en vivo](https://bu-datacontrol.github.io/process-mining-compras/) | Conformidad, cuellos de botella y reprocesos con PM4Py; matriz de decisión cuantificada (lead time de 10 a 7,6 días) y salida para Power BI | Python · PM4Py · SciPy |
 | [Pipeline ELT en GCP: SQL Server → BigQuery → Dataform](https://github.com/bu-datacontrol/elt-gcp-northwind) · [demo en vivo](https://bu-datacontrol.github.io/elt-gcp-northwind/) | Carga incremental por hash con MERGE, data warehouse en estrella con pruebas de calidad y dashboard comercial | Python · BigQuery · Dataform |
 | [Machine Learning para decisiones comerciales](https://github.com/bu-datacontrol/ml-decisiones-comerciales) · [demo en vivo](https://bu-datacontrol.github.io/ml-decisiones-comerciales/) | Segmentación K-Means y predicción de fuga: 41 % de las fugas captadas llamando al 10 % de la cartera | Python · scikit-learn |
+| [ETL con Python: SQL Server → SQLite → Tablero gerencial](https://github.com/bu-datacontrol/etl-python-sqlserver-dashboard) · [demo en vivo](https://bu-datacontrol.github.io/etl-python-sqlserver-dashboard/) | Carga incremental por hash que detecta ventas nuevas, modificadas y anuladas; valida contra el origen y genera informe ejecutivo en PDF | Python · SQL Server · SQLite |
 
 > Datos sintéticos en todos los proyectos: ilustran el método sin exponer información de empresas reales.
 
