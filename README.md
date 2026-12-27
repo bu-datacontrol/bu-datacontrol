@@ -4,11 +4,15 @@ Profesional con **12 años en control de gestión, análisis financiero y BI**. 
 
 Traduzco los estados financieros a preguntas de ingeniería: cuantifico la brecha, la diagnostico con datos y la llevo a un proceso de mejora que la subdivide, investiga su causa raíz y la corrige.
 
-**En qué aporto**
-- Control de gestión y presupuesto: real vs presupuesto, rolling forecast, KPIs y análisis de EEFF
-- Forecasting con variables de negocio: escenarios, sensibilidad de palancas y probabilidad de cumplir metas
-- Arquitectura de datos para BI: ETL/ELT, data warehouse en modelo estrella y dashboards ejecutivos
-- Mejora de procesos: BPM y minería de procesos
+### En qué aporto
+
+Acompaño el dato desde el estado financiero hasta la solución implementada:
+
+1. **Entiendo el negocio desde los números.** Leo los EEFF y el control presupuestario (real vs. presupuesto, rolling forecast, rentabilidad, EBITDA) y detecto dónde está la brecha que importa.
+2. **Ordeno los datos para que sean confiables.** Integro fuentes con ETL/ELT (SQL Server, SSIS, Azure Data Factory, BigQuery) y construyo modelos en estrella con controles de cuadratura.
+3. **Hago visible el desempeño.** Diseño dashboards ejecutivos en Power BI (DAX, Power Query) que la gerencia usa para decidir, no solo para revisar.
+4. **Explico el porqué y anticipo el qué viene.** Uso modelos en Python (forecasting con SARIMAX y Prophet, machine learning, minería de procesos) para encontrar causas, medir el efecto de cada palanca y estimar la probabilidad de cumplir metas.
+5. **Convierto el hallazgo en solución.** Automatizo reportes, cierres y validaciones con Python e IA, y rediseño procesos con BPM. Por ejemplo, el análisis presupuesto vs. real pasó de **20 a 3 días**, y mis análisis de rentabilidad contribuyeron a **+31 % y +10 % de EBITDA**.
 
 ### Proyectos
 
