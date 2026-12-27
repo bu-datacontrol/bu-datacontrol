@@ -2,6 +2,8 @@
 
 Profesional con **12 años en control de gestión, análisis financiero y BI**. Conecto el mundo de negocio con el de datos: diseño sistemas de control, modelos de forecasting y dashboards que se usan para decidir, no solo para reportar.
 
+Traduzco los estados financieros a preguntas de ingeniería: cuantifico la brecha, la diagnostico con datos y la llevo a un proceso de mejora que la subdivide, investiga su causa raíz y la corrige.
+
 **En qué aporto**
 - Control de gestión y presupuesto: real vs presupuesto, rolling forecast, KPIs y análisis de EEFF
 - Forecasting con variables de negocio: escenarios, sensibilidad de palancas y probabilidad de cumplir metas
