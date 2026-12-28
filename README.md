@@ -1,4 +1,4 @@
-[![Portafolio · Control de Gestión, BI y Automatización con IA](https://bu-datacontrol.github.io/assets/banner.gif)](https://bu-datacontrol.github.io/)
+[![Portafolio · Control de Gestión, BI y Automatización con IA](https://bu-datacontrol.github.io/assets/banner.gif?v=9)](https://bu-datacontrol.github.io/)
 
 ## Control de Gestión · Business Intelligence · Data Science
 
